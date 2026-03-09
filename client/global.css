@@ -1,0 +1,110 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 31% 94%;
+    --foreground: 350 77% 15%;
+
+    --card: 36 31% 96%;
+    --card-foreground: 350 77% 15%;
+
+    --popover: 36 31% 94%;
+    --popover-foreground: 350 77% 15%;
+
+    --primary: 350 77% 24%;
+    --primary-foreground: 36 31% 94%;
+
+    --secondary: 44 53% 54%;
+    --secondary-foreground: 350 77% 15%;
+
+    --muted: 36 20% 85%;
+    --muted-foreground: 350 30% 35%;
+
+    --accent: 44 53% 54%;
+    --accent-foreground: 350 77% 24%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 350 20% 80%;
+    --input: 350 20% 80%;
+    --ring: 44 53% 54%;
+
+    --radius: 0rem;
+
+    --sidebar-background: 36 31% 94%;
+    --sidebar-foreground: 350 77% 15%;
+    --sidebar-primary: 350 77% 24%;
+    --sidebar-primary-foreground: 36 31% 94%;
+    --sidebar-accent: 44 53% 54%;
+    --sidebar-accent-foreground: 350 77% 24%;
+    --sidebar-border: 350 20% 80%;
+    --sidebar-ring: 44 53% 54%;
+  }
+
+  .dark {
+    --background: 350 77% 10%;
+    --foreground: 36 31% 94%;
+
+    --card: 350 77% 12%;
+    --card-foreground: 36 31% 94%;
+
+    --popover: 350 77% 10%;
+    --popover-foreground: 36 31% 94%;
+
+    --primary: 44 53% 54%;
+    --primary-foreground: 350 77% 10%;
+
+    --secondary: 350 77% 24%;
+    --secondary-foreground: 36 31% 94%;
+
+    --muted: 350 40% 20%;
+    --muted-foreground: 36 20% 80%;
+
+    --accent: 44 53% 54%;
+    --accent-foreground: 350 77% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 350 40% 20%;
+    --input: 350 40% 20%;
+    --ring: 44 53% 54%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
